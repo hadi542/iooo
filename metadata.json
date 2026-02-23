@@ -1,0 +1,8 @@
+
+{
+  "name": "REHVC",
+  "description": "REHVC is a premium, automated AI VC interview platform featuring real-time two-way voice interaction, dynamic question generation, and investor-grade reporting.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
